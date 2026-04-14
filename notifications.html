@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+  <h2>Notifications</h2>
+  <div id="notify"></div>
+</div>
+
+<script>
+$.ajax({
+  url: "http://localhost/AI_study_planner/Backend/notifications.php",
+  success: function(data){
+    $("#notify").html(data);
+  },
+  error: function(){
+    alert("Error loading notifications");
+  }
+});
+</script>
+
+</body>
+</html>
